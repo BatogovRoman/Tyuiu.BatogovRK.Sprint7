@@ -223,5 +223,20 @@ namespace Tyuiu.BatogovRK.Sprint7.Project.V9
         {
 
         }
+
+        private void toolTip2_Popup(object sender, PopupEventArgs e)
+        {
+
+        }
+
+        private void saveFileDialogMain_BRK_FileOk(object sender, CancelEventArgs e)
+        {
+
+        }
+
+        private void toolTip1_Popup(object sender, PopupEventArgs e)
+        {
+
+        }
     }
 }

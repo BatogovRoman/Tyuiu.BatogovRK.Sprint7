@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            components = new System.ComponentModel.Container();
             panelUp_BRK = new Panel();
             buttonAbout = new Button();
             buttonReset_BRK = new Button();
@@ -45,6 +46,7 @@
             dataGridViewBase_BRK = new DataGridView();
             openFileDialogMain_BRK = new OpenFileDialog();
             saveFileDialogMain_BRK = new SaveFileDialog();
+            toolTip1 = new ToolTip(components);
             panelUp_BRK.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
@@ -67,7 +69,7 @@
             panelUp_BRK.Location = new Point(0, 0);
             panelUp_BRK.Margin = new Padding(4, 5, 4, 5);
             panelUp_BRK.Name = "panelUp_BRK";
-            panelUp_BRK.Size = new Size(1143, 134);
+            panelUp_BRK.Size = new Size(1143, 184);
             panelUp_BRK.TabIndex = 0;
             panelUp_BRK.Paint += panelUp_BRK_Paint;
             // 
@@ -76,11 +78,12 @@
             buttonAbout.Anchor = AnchorStyles.Right;
             buttonAbout.BackColor = SystemColors.ActiveCaption;
             buttonAbout.Image = Properties.Resources.info;
-            buttonAbout.Location = new Point(913, 23);
+            buttonAbout.Location = new Point(913, 48);
             buttonAbout.Margin = new Padding(4, 5, 4, 5);
             buttonAbout.Name = "buttonAbout";
             buttonAbout.Size = new Size(205, 90);
             buttonAbout.TabIndex = 5;
+            toolTip1.SetToolTip(buttonAbout, "Справка");
             buttonAbout.UseVisualStyleBackColor = false;
             buttonAbout.Click += buttonAbout_Click;
             // 
@@ -91,23 +94,25 @@
             buttonReset_BRK.Enabled = false;
             buttonReset_BRK.ForeColor = SystemColors.ActiveBorder;
             buttonReset_BRK.Image = Properties.Resources.delete;
-            buttonReset_BRK.Location = new Point(254, 31);
+            buttonReset_BRK.Location = new Point(275, 56);
             buttonReset_BRK.Margin = new Padding(4, 5, 4, 5);
             buttonReset_BRK.Name = "buttonReset_BRK";
             buttonReset_BRK.Size = new Size(217, 75);
             buttonReset_BRK.TabIndex = 4;
+            toolTip1.SetToolTip(buttonReset_BRK, "Стереть значения");
             buttonReset_BRK.UseVisualStyleBackColor = false;
             buttonReset_BRK.Click += buttonReset_BRK_Click;
             // 
             // buttonSave_BRK
             // 
             buttonSave_BRK.BackColor = SystemColors.Window;
-            buttonSave_BRK.Location = new Point(69, 72);
+            buttonSave_BRK.Location = new Point(69, 110);
             buttonSave_BRK.Margin = new Padding(4, 5, 4, 5);
             buttonSave_BRK.Name = "buttonSave_BRK";
             buttonSave_BRK.Size = new Size(160, 58);
             buttonSave_BRK.TabIndex = 3;
             buttonSave_BRK.Text = "Сохранить файл";
+            toolTip1.SetToolTip(buttonSave_BRK, "Сохранить отредактированную таблицу\r\n");
             buttonSave_BRK.UseVisualStyleBackColor = false;
             buttonSave_BRK.Click += buttonSave_BRK_Click;
             // 
@@ -115,7 +120,7 @@
             // 
             pictureBox2.Image = Properties.Resources.save;
             pictureBox2.InitialImage = Properties.Resources.save;
-            pictureBox2.Location = new Point(0, 72);
+            pictureBox2.Location = new Point(4, 106);
             pictureBox2.Margin = new Padding(4, 5, 4, 5);
             pictureBox2.Name = "pictureBox2";
             pictureBox2.Size = new Size(61, 62);
@@ -129,7 +134,7 @@
             pictureBox1.BackColor = SystemColors.Window;
             pictureBox1.Image = Properties.Resources.load;
             pictureBox1.InitialImage = Properties.Resources.load;
-            pictureBox1.Location = new Point(0, 0);
+            pictureBox1.Location = new Point(4, 23);
             pictureBox1.Margin = new Padding(4, 5, 4, 5);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(61, 61);
@@ -141,12 +146,13 @@
             // buttonLoad_BRK
             // 
             buttonLoad_BRK.ForeColor = SystemColors.ActiveCaptionText;
-            buttonLoad_BRK.Location = new Point(69, 5);
+            buttonLoad_BRK.Location = new Point(69, 26);
             buttonLoad_BRK.Margin = new Padding(4, 5, 4, 5);
             buttonLoad_BRK.Name = "buttonLoad_BRK";
             buttonLoad_BRK.Size = new Size(160, 58);
             buttonLoad_BRK.TabIndex = 0;
             buttonLoad_BRK.Text = "Выбрать файл";
+            toolTip1.SetToolTip(buttonLoad_BRK, "Выберите нужный файл для работы");
             buttonLoad_BRK.UseVisualStyleBackColor = true;
             buttonLoad_BRK.Click += buttonLoad_BRK_Click;
             // 
@@ -174,6 +180,7 @@
             buttonRight_BRK.Name = "buttonRight_BRK";
             buttonRight_BRK.Size = new Size(98, 89);
             buttonRight_BRK.TabIndex = 3;
+            toolTip1.SetToolTip(buttonRight_BRK, "Пролистнуть вправо\r\n");
             buttonRight_BRK.UseVisualStyleBackColor = false;
             buttonRight_BRK.Click += buttonRight_BRK_Click;
             // 
@@ -187,18 +194,20 @@
             buttonLeft_BRK.Name = "buttonLeft_BRK";
             buttonLeft_BRK.Size = new Size(99, 89);
             buttonLeft_BRK.TabIndex = 2;
+            toolTip1.SetToolTip(buttonLeft_BRK, "Пролистнуть влево\r\n");
             buttonLeft_BRK.UseVisualStyleBackColor = false;
             buttonLeft_BRK.Click += buttonLeft_BRK_Click;
             // 
             // textBoxSearch_BRK
             // 
             textBoxSearch_BRK.BackColor = SystemColors.GradientInactiveCaption;
-            textBoxSearch_BRK.Location = new Point(163, 39);
+            textBoxSearch_BRK.Location = new Point(166, 31);
             textBoxSearch_BRK.Margin = new Padding(4, 5, 4, 5);
             textBoxSearch_BRK.Multiline = true;
             textBoxSearch_BRK.Name = "textBoxSearch_BRK";
-            textBoxSearch_BRK.Size = new Size(391, 45);
+            textBoxSearch_BRK.Size = new Size(391, 53);
             textBoxSearch_BRK.TabIndex = 1;
+            toolTip1.SetToolTip(textBoxSearch_BRK, "Введите нужно слово или значение\r\n");
             // 
             // buttonSearch_BRK
             // 
@@ -210,6 +219,7 @@
             buttonSearch_BRK.Size = new Size(141, 98);
             buttonSearch_BRK.TabIndex = 0;
             buttonSearch_BRK.Text = "Поиск";
+            toolTip1.SetToolTip(buttonSearch_BRK, "Найти\r\n");
             buttonSearch_BRK.UseVisualStyleBackColor = false;
             buttonSearch_BRK.Click += buttonSearch_BRK_Click;
             // 
@@ -218,10 +228,10 @@
             panelCenter_BRK.BackColor = SystemColors.HighlightText;
             panelCenter_BRK.Controls.Add(groupBoxTex_BRK);
             panelCenter_BRK.Dock = DockStyle.Fill;
-            panelCenter_BRK.Location = new Point(0, 134);
+            panelCenter_BRK.Location = new Point(0, 184);
             panelCenter_BRK.Margin = new Padding(4, 5, 4, 5);
             panelCenter_BRK.Name = "panelCenter_BRK";
-            panelCenter_BRK.Size = new Size(1143, 503);
+            panelCenter_BRK.Size = new Size(1143, 453);
             panelCenter_BRK.TabIndex = 2;
             // 
             // groupBoxTex_BRK
@@ -233,7 +243,7 @@
             groupBoxTex_BRK.Margin = new Padding(4, 5, 4, 5);
             groupBoxTex_BRK.Name = "groupBoxTex_BRK";
             groupBoxTex_BRK.Padding = new Padding(4, 5, 4, 5);
-            groupBoxTex_BRK.Size = new Size(1143, 503);
+            groupBoxTex_BRK.Size = new Size(1143, 453);
             groupBoxTex_BRK.TabIndex = 0;
             groupBoxTex_BRK.TabStop = false;
             groupBoxTex_BRK.Text = "Данные";
@@ -247,7 +257,7 @@
             dataGridViewBase_BRK.Margin = new Padding(4, 5, 4, 5);
             dataGridViewBase_BRK.Name = "dataGridViewBase_BRK";
             dataGridViewBase_BRK.RowHeadersWidth = 62;
-            dataGridViewBase_BRK.Size = new Size(1135, 469);
+            dataGridViewBase_BRK.Size = new Size(1135, 419);
             dataGridViewBase_BRK.TabIndex = 0;
             dataGridViewBase_BRK.CellContentClick += dataGridViewBase_BRK_CellContentClick;
             // 
@@ -255,6 +265,14 @@
             // 
             openFileDialogMain_BRK.FileName = "openFileDialog1";
             openFileDialogMain_BRK.FileOk += openFileDialogMain_BRK_FileOk;
+            // 
+            // saveFileDialogMain_BRK
+            // 
+            saveFileDialogMain_BRK.FileOk += saveFileDialogMain_BRK_FileOk;
+            // 
+            // toolTip1
+            // 
+            toolTip1.Popup += toolTip1_Popup;
             // 
             // FormMain
             // 
@@ -299,5 +317,6 @@
         private TextBox textBoxSearch_BRK;
         private Button buttonRight_BRK;
         private Button buttonLeft_BRK;
+        private ToolTip toolTip1;
     }
 }
